@@ -1,0 +1,6 @@
+{
+  "name": "Ironclad Home Services — Plumbing, Electrical & Roofing",
+  "description": "Trusted 24/7 licensed plumbing, electrical, and roofing services in Austin, TX and surrounding areas. Fast. Fair. Fixed Right.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
